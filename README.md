@@ -170,5 +170,5 @@ GitHub: https://github.com/masoom849
 Thank you for visiting my project!
 ## Project Dashboard
 
-![Web Security Platform Dashboard] (screenshots/dashboard.png)
+![Web Security Platform Dashboard](screenshots/dashboard.png)
 
